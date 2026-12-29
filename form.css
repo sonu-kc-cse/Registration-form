@@ -1,0 +1,10 @@
+
+body{font-family:Arial,sans-serif;background:#eef2f7;color:#1d2b3a;margin:0;padding:20px}
+.box{max-width:600px;margin:auto;background:#fff;padding:24px;border-radius:8px;border-top:6px solid #0f6b6e}
+label{display:block;margin-top:12px;font-weight:bold}
+input,select,textarea{width:100%;padding:8px;margin-top:4px;box-sizing:border-box;border:1px solid #bbb}
+button{margin-top:16px;padding:10px 20px;background:#0f6b6e;color:#fff;border:0;cursor:pointer}
+#errors{color:#b00020}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #ccc;padding:8px;text-align:left}
+th{background:#e3f0f0;width:35%}
